@@ -9,7 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: unzip -o "$(ls *.zip | head -n 1)"
+    - run: unzip -o GemSMP.zip
       - run: mvn -B -f GemSMP/pom.xml package
       - uses: actions/upload-artifact@v4
         with:
